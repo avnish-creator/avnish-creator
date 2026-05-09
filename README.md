@@ -9,7 +9,7 @@ Email Me 👉 ✉️ **avnishavnish7@gmail.com** For Collaboration/Project or An
 - 🤔 **I’m looking for help with:** Advanced SQL and Kubernetes
 - 💬 **Ask me about:** Collaboration, Techn Questionnairs 
 - 📫 **How to reach me:** avnishavnish7@gmail.com
-- 😄 **Pronouns:** Avnish
+- 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
 <!-- Snake Game Repo View -->
