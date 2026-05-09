@@ -1,4 +1,16 @@
+# 💫 Hi 👋, I'm Avnish Ojha
+**A passionate Data Analyst || Business Analyst || SQL Developer from India**
 
+Email Me 👉 ✉️ **avnishavnish7@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+
+- 🔭 **I’m currently working on:** Data Analysis and Scraping
+- 🌱 **I’m currently learning:** Generative AI and LLM's
+- 👯 **I’m looking to collaborate on:** ANN and CNN Projects
+- 🤔 **I’m looking for help with:** Advanced SQL and Kubernetes
+- 💬 **Ask me about:** Collaboration, Techn Questionnairs 
+- 📫 **How to reach me:** avnishavnish7@gmail.com
+- 😄 **Pronouns:** Avnish
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/avnishhh.10) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/avnishojha) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:avnishavnish7@gmail.com) 
 
